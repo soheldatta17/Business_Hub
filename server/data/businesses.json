@@ -1,0 +1,37 @@
+[
+  {
+    "id": "me8bwk6wfdhcjv4ty8u",
+    "name": "abc",
+    "ownerName": "sohel",
+    "email": "sohel@gmail.com",
+    "phone": "1234567890",
+    "address": "abc",
+    "city": "Kolkata",
+    "state": "West Bengal",
+    "pincode": "700079",
+    "businessType": "manufacturing",
+    "category": "IT",
+    "udyamNumber": "UDYAM-XX-00-0000000",
+    "gstNumber": "22AAAAA0000A1Z5",
+    "status": "pending",
+    "createdAt": "2025-08-12T09:18:07.160Z",
+    "updatedAt": "2025-08-12T09:18:47.087Z",
+    "scrapedData": {
+      "lastUpdated": "2025-08-12T09:18:47.087Z",
+      "registrationStatus": "Inactive",
+      "additionalInfo": {
+        "udyamNumber": "UDYAM-XX-00-0000000",
+        "status": "Inactive",
+        "registrationDate": "2024-12-22",
+        "validity": "Permanent",
+        "principalActivity": "Consulting services",
+        "employeeCount": 3,
+        "investmentInPlant": 839579,
+        "turnover": 1496708,
+        "lastUpdated": "2025-08-12T09:18:47.086Z",
+        "dataSource": "Udyam Registration Portal",
+        "verified": true
+      }
+    }
+  }
+]
